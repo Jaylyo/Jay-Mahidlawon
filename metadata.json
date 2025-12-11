@@ -1,0 +1,7 @@
+{
+  "name": "CebuSafeTour",
+  "description": "Your ultimate companion for safe and enjoyable travel in Cebu. Features tourist attractions, real-time safety advisories, and one-touch emergency assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
